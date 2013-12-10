@@ -25,6 +25,11 @@ The following parameters are standard and must be supplied for each search:
 
 The other URL parameters differ according to search type:
 ### documentByDRS
+1. **language**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: language identifier;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: [see ISO 639-1 codes](http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)  
+
 ### documentByExternalID
 ### documentByID
 ### documentByName
