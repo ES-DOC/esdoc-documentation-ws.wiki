@@ -11,15 +11,15 @@ The ES-DOC API supports 3 types of operation:
 The ES-DOC Search API exposes a single faceted endpoint:  _http://api.es-doc.org/1/search_.  This endpoint supports the HTTP GET verb and the JSONP protocol.  Search facets are passed as URL query parameters.  
 
 The following parameters are standard and mandatory:  
-1. project - project identifier validated against list of projects supported by ES-DOC.  
-2. timestamp - timestamp when client invoked search endpoint.  
-3. searchType : type of search being performed, must be one of:  
-* documentByDRS
-* documentByExternalID
-* documentByID
-* documentByName
-* documentSummaryByName
-* se1
+1. **project** - project identifier validated against list of projects supported by ES-DOC.  
+2. **timestamp** - timestamp when client invoked search endpoint.  
+3. **searchType** : type of search being performed, must be one of:  
+* _documentByDRS_
+* _documentByExternalID_
+* _documentByID_
+* _documentByName_
+* _documentSummaryByName_
+* _se1_
 
 
 
