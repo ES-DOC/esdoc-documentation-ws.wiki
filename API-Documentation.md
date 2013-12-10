@@ -8,6 +8,7 @@ The ES-DOC API supports 3 types of operation:
 3. Compare - supports download of documentation metadata appropriate for delivering comparison use cases.
 
 ## Search  
+The ES-DOC Search API exposes a single endpoint:  _http://api.es-doc.org/1/search_.
 
 
 ## Publish
