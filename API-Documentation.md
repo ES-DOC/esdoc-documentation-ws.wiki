@@ -37,13 +37,61 @@ The other URL parameters differ according to search type:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document ontology;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: cim.1;  
-3. **drsPath**  
+4. **drsPath**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: / delimited string of directory syntax structure (DRS) elements;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
 
 ### documentByExternalID
+1. **language**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document language identifier;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: [see ISO 639-1 codes](http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)  
+2. **encoding**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document encoding type;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: json, xml, xml-metafor-cim-v1;  
+3. **ontology**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document ontology;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: cim.1;  
+4. **drsPath**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: / delimited string of directory syntax structure (DRS) elements;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
+
 ### documentByID
+1. **language**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document language identifier;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: [see ISO 639-1 codes](http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)  
+2. **encoding**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document encoding type;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: json, xml, xml-metafor-cim-v1;  
+3. **ontology**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document ontology;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: cim.1;  
+4. **drsPath**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: / delimited string of directory syntax structure (DRS) elements;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
+
 ### documentByName
+1. **language**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document language identifier;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: [see ISO 639-1 codes](http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)  
+2. **encoding**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document encoding type;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: json, xml, xml-metafor-cim-v1;  
+3. **ontology**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document ontology;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: cim.1;  
+4. **drsPath**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: / delimited string of directory syntax structure (DRS) elements;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
+
 ### se1
 
 ## Publish
