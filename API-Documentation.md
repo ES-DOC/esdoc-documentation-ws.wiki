@@ -57,13 +57,13 @@ The other URL parameters differ according to search type:
 4. **externalID**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: an external identifier used to resolve one or more documents;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
-4. **externalType**  
+5. **externalType**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: type of external identifier used to resolve one or more documents;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
-5. **typeWhiteList**  
+6. **typeWhiteList**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: list of document types to include in search result;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: false;  
-5. **typeBlackList**  
+7. **typeBlackList**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: list of document types to exclude in search result;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: false;  
 
@@ -80,8 +80,11 @@ The other URL parameters differ according to search type:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document ontology;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: cim.1;  
-4. **drsPath**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: / delimited string of directory syntax structure (DRS) elements;  
+4. **id**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document idenftifier;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
+5. **version**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document version;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
 
 ### documentByName
@@ -97,9 +100,15 @@ The other URL parameters differ according to search type:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document ontology;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: cim.1;  
-4. **drsPath**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: / delimited string of directory syntax structure (DRS) elements;  
+4. **name**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document name;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
+5. **type**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document type;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
+5. **institute**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: institute associated with document;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: false;  
 
 ### se1
 
