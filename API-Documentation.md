@@ -127,5 +127,9 @@ The other URL parameters differ according to search type:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: false;  
 
 ## Publish
+The ES-DOC Publish API is RESTful and supports 3 endpoints:  
+1.  _http://api.es-doc.org/1/publish_.  
+
+This endpoint supports the HTTP GET verb and the JSONP protocol.  
 
 ## Compare
