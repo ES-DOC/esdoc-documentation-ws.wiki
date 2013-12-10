@@ -13,7 +13,6 @@ The ES-DOC Search API exposes a single faceted endpoint:  _http://api.es-doc.org
 The following parameters are standard and mandatory:  
 1. **project** - project identifier, must be one of:  
 2. **timestamp** - timestamp when client invoked search endpoint.  
-
 3. **searchType** : type of search being performed, must be one of:  
 * _documentByDRS_
 * _documentByExternalID_
