@@ -1,3 +1,5 @@
+## Overview
+
 The ES-DOC API has been designed not only to support the set of tools developed and maintained by the ES-DOC team but also, overtime, to support tools developed by 3rd parties.  The API, currently at version 1, is a set of relatively simple web-service end-points that can be invoked from both a browser and scripts. 
 
 The ES-DOC API supports 3 types of operation:
