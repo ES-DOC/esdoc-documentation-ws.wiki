@@ -111,6 +111,20 @@ The other URL parameters differ according to search type:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: false;  
 
 ### se1
+1. **documentLanguage**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document language identifier;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: [see ISO 639-1 codes](http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)  
+2. **documentType**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document type identifier;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
+3. **documentVersion**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document type identifier;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: all, latest, or a number;
+4. **institute**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: institute associated with document;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: false;  
 
 ## Publish
 
