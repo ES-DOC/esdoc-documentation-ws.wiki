@@ -128,7 +128,20 @@ The other URL parameters differ according to search type:
 
 ## Publish
 The ES-DOC Publish API is RESTful and supports 3 endpoints:  
-1.  _http://api.es-doc.org/1/publish_.  
+1.  _http://api.es-doc.org/1/publish_  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_desciption_: document collection endpoint.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_HTTP verbs_: POST
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;notes: new documents are POSTed to this endpoint.
+
+2.  _http://api.es-doc.org/1/publish/id_  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_desciption_: document collection endpoint.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_HTTP verbs_: POST
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;notes: new documents are POSTed to this endpoint.
+
+3.  _http://api.es-doc.org/1/publish/id/version_  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_desciption_: document collection endpoint.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_HTTP verbs_: POST
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;notes: new documents are POSTed to this endpoint.
 
 This endpoint supports the HTTP GET verb and the JSONP protocol.  
 
