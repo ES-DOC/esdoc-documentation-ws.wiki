@@ -10,7 +10,7 @@ The ES-DOC API supports 3 types of operation:
 ## Search  
 The ES-DOC Search API exposes a single faceted endpoint:  _http://api.es-doc.org/1/search_.  This endpoint supports the HTTP GET verb and the JSONP protocol.  Search facets are passed as URL query parameters.  
 
-The following parameters are standard and mandatory:  
+The following parameters are standard and must be supplied for each search:  
 1. **project**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: project identifier;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
@@ -23,14 +23,12 @@ The following parameters are standard and mandatory:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: documentByDRS, documentByExternalID, documentByID, documentByName, documentSummaryByName, se1  
 
-* _documentByDRS_
-* _documentByExternalID_
-* _documentByID_
-* _documentByName_
-* _documentSummaryByName_
-* _se1_
-
-
+The other URL parameters differ according to search type:
+**documentByDRS**
+**documentByExternalID**
+**documentByID**
+**documentByName**
+### se1
 
 ## Publish
 
