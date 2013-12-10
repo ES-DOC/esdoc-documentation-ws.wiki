@@ -16,7 +16,9 @@ The following parameters are standard and mandatory:
 * _dcmip-2012_  
 * _qed-2013_  
 * _cordex_  
+
 2. **timestamp** - timestamp when client invoked search endpoint.  
+
 3. **searchType** : type of search being performed, must be one of:  
 * _documentByDRS_
 * _documentByExternalID_
