@@ -131,18 +131,19 @@ The ES-DOC Publish API is RESTful and supports 3 endpoints:
 1. _http://api.es-doc.org/1/publish_   
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_desciption_: document collection endpoint.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_supported http verbs_: POST  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;notes: new documents are POSTed to this endpoint.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;note: new documents are POSTed to this endpoint.  
 
-2. _http://api.es-doc.org/1/publish/id_  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_desciption_: document collection endpoint.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_supported http verbs_: POST  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;notes: new documents are POSTed to this endpoint.  
+2. _http://api.es-doc.org/1/publish/{id}_  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_desciption_: document instance endpoint.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_supported http verbs_: GET, DELETE, HEAD  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;note: existing document is retrieved, deleted via this endpoint.  
 
-3. _http://api.es-doc.org/1/publish/id/version_   
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_desciption_: document collection endpoint.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_supported http verbs_: POST  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;notes: new documents are POSTed to this endpoint.  
+3. _http://api.es-doc.org/1/publish/{id}/{version}_   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_desciption_: document version endpoint.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_supported http verbs_: GET, DELETE, HEAD  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;note: existing document version is retrieved, deleted via this endpoint.  
 
-This endpoint supports the HTTP GET verb and the JSONP protocol.  
+**NOTE - the publishing endpoint is currently available in test mode only until relevant security policies are agreed upon by ES-DOC partners.**
 
 ## Compare
+The ES-DOC Compare API does not expose an endpoint  It makes available setup data in json/jsonp formats so that 3rd parties can build alternative comparators.  Please contact ES-DOC for further information.  
