@@ -24,10 +24,10 @@ The following parameters are standard and must be supplied for each search:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: documentByDRS, documentByExternalID, documentByID, documentByName, documentSummaryByName, se1  
 
 The other URL parameters differ according to search type:
-**documentByDRS**
-**documentByExternalID**
-**documentByID**
-**documentByName**
+### documentByDRS
+### documentByExternalID
+### documentByID
+### documentByName
 ### se1
 
 ## Publish
