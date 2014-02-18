@@ -21,7 +21,7 @@ The following URL query parameters are standard and **must be supplied for each 
 3. **searchType** : type of search being performed, must be one of:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: type of search being performed;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: documentByDRS, documentByExternalID, documentByID, documentByName, documentSummaryByName, se1  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: documentByDRS | documentByExternalID | documentByID | documentByName | documentSummaryByName | se1  
 
 The other URL parameters differ according to search type:
 ### documentByDRS
