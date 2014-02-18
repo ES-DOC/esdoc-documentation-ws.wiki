@@ -14,7 +14,7 @@ The following URL query parameters are standard and **must be supplied for each 
 1. **project**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: project identifier;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: cmip5, dcmip-2012, qed-2013, cordex.   
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: cmip5 | dcmip-2012 | qed-2013 | cordex.   
 2. **timestamp**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: timestamp when client invoked search endpoint;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
