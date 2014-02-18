@@ -49,7 +49,7 @@ The other URL parameters differ according to search type:
 2. **encoding**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document encoding type;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: json, xml, xml-metafor-cim-v1;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: json | xml | xml-metafor-cim-v1;  
 3. **ontology**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document ontology;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
@@ -75,7 +75,7 @@ The other URL parameters differ according to search type:
 2. **encoding**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document encoding type;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: json, xml, xml-metafor-cim-v1;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: json | xml | xml-metafor-cim-v1;  
 3. **ontology**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document ontology;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
