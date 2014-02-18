@@ -95,7 +95,7 @@ The other URL parameters differ according to search type:
 2. **encoding**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document encoding type;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: json, xml, xml-metafor-cim-v1;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: json | xml | xml-metafor-cim-v1;  
 3. **ontology**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document ontology;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
@@ -121,7 +121,7 @@ The other URL parameters differ according to search type:
 3. **documentVersion**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document type identifier;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: all, latest, or a number;
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: all | latest | a positive integer;
 4. **institute**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: institute associated with document;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: false;  
