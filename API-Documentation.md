@@ -128,17 +128,18 @@ The other URL parameters differ according to search type:
 
 ## Publish
 The ES-DOC Publish API is RESTful and supports 3 endpoints:  
-1.  _[http://api.es-doc.org/1/publish](http://api.es-doc.org/1/publish)_   
+
+1.  [http://api.es-doc.org/1/publish](http://api.es-doc.org/1/publish)  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_desciption_: document collection endpoint.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_supported http verbs_: POST  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;note: new documents are POSTed to this endpoint.  
 
-2.  _[http://api.es-doc.org/1/publish/{id}](http://api.es-doc.org/1/publish/{id})_   
+2.  [http://api.es-doc.org/1/publish/{id}](http://api.es-doc.org/1/publish/{id})  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_desciption_: document instance endpoint.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_supported http verbs_: GET, DELETE, HEAD  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;note: existing document is retrieved, deleted via this endpoint.  
 
-3.  _[http://api.es-doc.org/1/publish/{id}/{version}](http://api.es-doc.org/1/publish/{id}/{version})_    
+3.  [http://api.es-doc.org/1/publish/{id}/{version}](http://api.es-doc.org/1/publish/{id}/{version})  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_desciption_: document version endpoint.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_supported http verbs_: GET, DELETE, HEAD  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;note: existing document version is retrieved, deleted via this endpoint.  
