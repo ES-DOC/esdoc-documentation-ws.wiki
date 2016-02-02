@@ -4,9 +4,9 @@ The ES-DOC web-service API is designed to support ES-DOC tools and also tools de
 
 The ES-DOC API supports 3 types of operation:  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Search** - supports the resolution of various identifiers to project specific documentation;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Publish** - supports remote documentation creation, retrieval, update and deletion.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Compare** - supports download of documentation metadata appropriate for delivering comparison use cases.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Search** - resolves various identifiers to documentation;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Publish** - supports documentation creation, retrieval, update and deletion.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Compare** - exposes metadata relevant to delivering comparison use cases.  
 
 ## Search  
 The ES-DOC Search web-service API exposes a single HTTP GET endpoint:  
