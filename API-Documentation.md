@@ -13,7 +13,7 @@ The ES-DOC Search web-service API exposes a single HTTP GET endpoint with search
 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_http://api.es-doc.org/2/document/search_.  
 
-The following URL query parameters are standard and **must be supplied for each search**:  
+The following URL query parameters **must be supplied for each search**:  
 
 1. **project**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: project identifier;  
