@@ -82,20 +82,20 @@ The other URL parameters differ according to search type:
 The ES-DOC Publish API is RESTful and supports the following endpoints:  
 
 http://api.es-doc.org/2/document/retrieve?document_id={X}&document_version={Y}&encoding={Z}  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document retrieval endpoint.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: retrieves a previously published document    
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_supported http verbs_: GET  
 
 http://api.es-doc.org/2/document/create  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: create new document    
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: uploads a new document    
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_supported http verbs_: POST  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;HTTP header Content-Type=application/json  
 
 http://api.es-doc.org/2/document/delete?document_id={X}&document_version={Y}  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: delete existing document    
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: deletes a previously published document    
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_supported http verbs_: DELETE  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;note: existing document version is retrieved, deleted via this endpoint.  
 
-**NOTE - the publishing endpoint is currently available in test mode only until relevant security policies are agreed upon by ES-DOC partners.**
+**NOTE - Until relevant security policies are agreed upon by ES-DOC partners the publishing endpoint in available in test mode only .**
 
 ## Compare
 The ES-DOC Compare API does not expose an endpoint  It makes available data in json/jsonp formats so that 3rd parties can build alternative comparators.  The setup data is available [here](https://github.com/ES-DOC/esdoc-static/tree/master/data).  The setup data files are named according to the following convention:  
