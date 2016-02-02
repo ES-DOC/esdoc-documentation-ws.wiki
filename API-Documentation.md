@@ -35,111 +35,44 @@ The following URL query parameters are standard and **must be supplied for each 
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: documentation language code;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_default_: en  
+6. **onJSONPLoad**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: name of JSONP callback function;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: false;  
 
 The other URL parameters differ according to search type:
-### documentByDRS
-1. **language**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document language identifier;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: [see ISO 639-1 codes](http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)  
-2. **encoding**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document encoding type;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: json | xml | xml-metafor-cim-v1;  
-3. **ontology**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document ontology;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: cim.1;  
-4. **drsPath**  
+### searchType = drs  
+1. **drsPath**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: / delimited string of directory syntax structure (DRS) elements;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
 
-### documentByExternalID
-1. **language**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document language identifier;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: [see ISO 639-1 codes](http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)  
-2. **encoding**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document encoding type;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: json | xml | xml-metafor-cim-v1;  
-3. **ontology**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document ontology;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: cim.1;  
-4. **externalID**  
+### searchType = externalid
+1. **externalID**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: an external identifier used to resolve one or more documents;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
-5. **externalType**  
+2. **externalType**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: type of external identifier used to resolve one or more documents;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
-6. **typeWhiteList**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: list of document types to include in search result;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: false;  
-7. **typeBlackList**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: list of document types to exclude in search result;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: false;  
 
-### documentByID
-1. **language**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document language identifier;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: [see ISO 639-1 codes](http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)  
-2. **encoding**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document encoding type;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: json | xml | xml-metafor-cim-v1;  
-3. **ontology**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document ontology;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: cim.1;  
-4. **id**  
+### searchType = id
+1. **id**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document idenftifier;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
-5. **version**  
+2. **version**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document version;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
 
-### documentByName
-1. **language**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document language identifier;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: [see ISO 639-1 codes](http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)  
-2. **encoding**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document encoding type;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: json | xml | xml-metafor-cim-v1;  
-3. **ontology**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document ontology;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: cim.1;  
-4. **name**  
+### searchType = name 
+1. **name**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document name;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
-5. **type**  
+2. **type**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document type;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
-5. **institute**  
+3. **institute**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: institute associated with document;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: false;  
 
-### se1
-1. **documentLanguage**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document language identifier;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: [see ISO 639-1 codes](http://en.wikipedia.org/wiki/List_of_ISO_639-1_codes)  
-2. **documentType**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document type identifier;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
-3. **documentVersion**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document type identifier;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: all | latest | a positive integer;
-4. **institute**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: institute associated with document;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: false;  
-
-## Publish
+ ## Publish
 The ES-DOC Publish API is RESTful and supports 3 endpoints:  
 
 1.  [http://api.es-doc.org/1/publish](http://api.es-doc.org/1/publish)  
