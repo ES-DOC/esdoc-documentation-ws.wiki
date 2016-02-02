@@ -15,63 +15,63 @@ The ES-DOC Search web-service API exposes a single HTTP GET endpoint:
 
 Search facets passed as URL query parameters.  The following URL query parameters **must be supplied for each search**:  
 
-1. **project**  
+**project**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: project identifier;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: see list of available projects [here](http://search.es-doc.org/).   
-2. **encoding**  
+**encoding**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: encoding identifier;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: html | json | xml.  
-3. **timestamp**  
+**timestamp**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: integer timestamp when client invoked search endpoint;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
-4. **searchType**    
+**searchType**    
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: type of search being performed;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: drs | externalid | id | name  
-5. **ontology**  
+**ontology**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: documentation ontology identifier;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: cim.1 | cim.2    
-6. **language**  
+**language**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: documentation language code;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_default_: en  
-6. **onJSONPLoad**  
+**onJSONPLoad**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: name of JSONP callback function;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: false;  
 
 The other URL parameters differ according to search type:
 ### searchType = drs  
-1. **drsPath**  
+**drsPath**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: / delimited string of directory syntax structure (DRS) elements;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
 
 ### searchType = externalid
-1. **externalID**  
+**externalID**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: an external identifier used to resolve one or more documents;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
-2. **externalType**  
+**externalType**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: type of external identifier used to resolve one or more documents;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
 
 ### searchType = id
-1. **id**  
+**id**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document idenftifier;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
-2. **version**  
+**version**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document version;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
 
 ### searchType = name 
-1. **name**  
+**name**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document name;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
-2. **type**  
+**type**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document type;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
-3. **institute**  
+**institute**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: institute associated with document;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: false;  
 
