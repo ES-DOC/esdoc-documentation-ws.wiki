@@ -9,11 +9,11 @@ The ES-DOC API supports 3 types of operation:
 3. **Compare** - supports download of documentation metadata appropriate for delivering comparison use cases.  
 
 ## Search  
-The ES-DOC Search web-service API exposes a single HTTP GET endpoint with search facets passed as URL query parameters:  
+The ES-DOC Search web-service API exposes a single HTTP GET endpoint:  
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_http://api.es-doc.org/2/document/search_.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_http://api.es-doc.org/2/document/search_  
 
-The following URL query parameters **must be supplied for each search**:  
+Search facets passed as URL query parameters.  The following URL query parameters **must be supplied for each search**:  
 
 1. **project**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: project identifier;  
