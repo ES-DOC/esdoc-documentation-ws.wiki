@@ -1,6 +1,6 @@
 ## Overview
 
-The ES-DOC API is designed to support ES-DOC tools and also tools developed by 3rd parties.  The API, currently at version 2, is a set of relatively simple web-service end-points that can be invoked from both a browser and scripts. 
+The ES-DOC web-service API is designed to support ES-DOC tools and also tools developed by 3rd parties.  The API, currently at version 2, is a set of relatively simple web-service end-points that can be invoked from both a browser and scripts. 
 
 The ES-DOC API supports 3 types of operation:  
 
@@ -9,20 +9,32 @@ The ES-DOC API supports 3 types of operation:
 3. **Compare** - supports download of documentation metadata appropriate for delivering comparison use cases.  
 
 ## Search  
-The ES-DOC Search API exposes a single HTTP GET endpoint:  _http://api.es-doc.org/2/search_.  Search facets are passed as URL query parameters.  
+The ES-DOC Search web-service API exposes a single HTTP GET endpoint:  _http://api.es-doc.org/2/document/search_.  Search facets are passed as URL query parameters.  
 
 The following URL query parameters are standard and **must be supplied for each search**:  
 1. **project**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: project identifier;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: cmip5 | dcmip-2012 | qed-2013 | cordex.   
-2. **timestamp**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: timestamp when client invoked search endpoint;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: see list of available projects [here](http://search.es-doc.org/).   
+2. **encoding**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: encoding identifier;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
-3. **searchType** : type of search being performed, must be one of:  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: html | json | xml.  
+3. **timestamp**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: integer timestamp when client invoked search endpoint;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
+4. **searchType**    
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: type of search being performed;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: documentByDRS | documentByExternalID | documentByID | documentByName | documentSummaryByName | se1  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: drs | externalid | id | name  
+5. **ontology**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: documentation ontology identifier;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_whitelist_: cim.1 | cim.2    
+6. **language**  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: documentation language code;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_default_: en  
 
 The other URL parameters differ according to search type:
 ### documentByDRS
