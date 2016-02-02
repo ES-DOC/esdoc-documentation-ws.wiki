@@ -60,7 +60,7 @@ The other URL parameters differ according to search type:
 
 ### searchType = id
 **id**  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document idenftifier;  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document identifier;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: true;  
 **version**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document version;  
@@ -81,7 +81,7 @@ The other URL parameters differ according to search type:
 
 The ES-DOC Publish API is RESTful and supports the following endpoints:  
 
-http://api.es-doc.org/2/document/retrieve?document_id={X}&document_version={Y}&encoding={Z}  
+http://api.es-doc.org/2/document/retrieve?document_id={}&document_version={}&encoding={}  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: retrieves a previously published document    
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_supported http verbs_: GET  
 
@@ -90,7 +90,7 @@ http://api.es-doc.org/2/document/create
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_supported http verbs_: POST  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;HTTP header Content-Type=application/json  
 
-http://api.es-doc.org/2/document/delete?document_id={X}&document_version={Y}  
+http://api.es-doc.org/2/document/delete?document_id={}&document_version={}  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: deletes a previously published document    
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_supported http verbs_: DELETE  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;note: existing document version is retrieved, deleted via this endpoint.  
