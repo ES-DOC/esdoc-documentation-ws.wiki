@@ -77,21 +77,21 @@ The other URL parameters differ according to search type:
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: institute associated with document;  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_required_: false;  
 
- ## Publish
+## Publish  
+
 The ES-DOC Publish API is RESTful and supports 3 endpoints:  
 
-1.  [http://api.es-doc.org/1/publish](http://api.es-doc.org/1/publish)  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_desciption_: document collection endpoint.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_supported http verbs_: POST  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;note: new documents are POSTed to this endpoint.  
+1.  http://api.es-doc.org/2/document/retrieve?document_id={X}&document_version={Y}&encoding={Z}  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document retrieval endpoint.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_supported http verbs_: GET  
 
-2.  [http://api.es-doc.org/1/publish/{id}](http://api.es-doc.org/1/publish/{id})  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_desciption_: document instance endpoint.  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_supported http verbs_: GET, DELETE, HEAD  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;note: existing document is retrieved, deleted via this endpoint.  
+2.  http://api.es-doc.org/2/document/create](http://api.es-doc.org//2/document/create  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: create new document    
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_supported http verbs_: POST  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;note: set HTTP header Content-Type=application/json  
 
 3.  [http://api.es-doc.org/1/publish/{id}/{version}](http://api.es-doc.org/1/publish/{id}/{version})  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_desciption_: document version endpoint.  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: document version endpoint.  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_supported http verbs_: GET, DELETE, HEAD  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;note: existing document version is retrieved, deleted via this endpoint.  
 
