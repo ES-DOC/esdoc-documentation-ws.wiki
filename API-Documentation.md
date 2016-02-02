@@ -152,7 +152,10 @@ The ES-DOC Compare API does not expose an endpoint  It makes available data in j
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**compare.setup.{project-code}.{comparator-type}.json**.
 
 ## Client Tools
-The API can be accessed via the following client tools:  
-1. **pyesdoc**: A python client that exposes publishing functions.  Source code can be found [here](https://github.com/ES-DOC/esdoc-py-client).  
+
+The API can be accessed using the **pyesdoc** library:  
+
+* **installation**: pip install pyesdoc
+* **source code**: https://github.com/ES-DOC/esdoc-py-client  
 
 If you have further questions please contact ES-DOC.  
