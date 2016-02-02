@@ -14,7 +14,9 @@ The ES-DOC Search web-service API exposes a single HTTP GET endpoint:
 
 ### Search facets  
 
-Facets are passed as URL query parameters.  The following URL query parameters **must be supplied for each search**:  
+Facets are passed as URL query parameters.  
+
+The following URL query parameters **must be supplied for each search**:  
 
 **project**  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_description_: project identifier;  
