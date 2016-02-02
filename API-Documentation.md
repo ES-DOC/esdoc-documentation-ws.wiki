@@ -147,7 +147,7 @@ The ES-DOC Publish API is RESTful and supports 3 endpoints:
 **NOTE - the publishing endpoint is currently available in test mode only until relevant security policies are agreed upon by ES-DOC partners.**
 
 ## Compare
-The ES-DOC Compare API does not expose an endpoint  It makes available data in json/jsonp formats so that 3rd parties can build alternative comparators.  The setup data is available [here](https://github.com/ES-DOC/esdoc-static/tree/master/data).  The setup data files are named according to the following convention:  compare.setup.{project-code}.{comparator-type}.{json | jsonp}.
+The ES-DOC Compare API does not expose an endpoint  It makes available data in json/jsonp formats so that 3rd parties can build alternative comparators.  The setup data is available [here](https://github.com/ES-DOC/esdoc-static/tree/master/data).  The setup data files are named according to the following convention:  compare.setup.{project-code}.{comparator-type}.json.
 
 ## Client Tools
 The API can be accessed via the following client tools:  
